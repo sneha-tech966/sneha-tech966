@@ -104,10 +104,6 @@ goal: industry-relevant AI and data projects where ML meets security
 </tr>
 </table>
 
-<a name="exploring"></a>
-<img src="h-exploring.svg" alt="Currently Exploring" width="100%">
-learning: [ RAG document Q&A, machine learning, SQL ]
-
 
 ```mermaid
 %%{init: {'theme':'dark','themeVariables':{'primaryColor':'#111a35','primaryBorderColor':'#22d3ee','primaryTextColor':'#c9d4f0','lineColor':'#6b7a9f','fontSize':'13px'}}}%%
