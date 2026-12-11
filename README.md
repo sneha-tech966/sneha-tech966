@@ -102,20 +102,9 @@ goal: industry-relevant AI and data projects where ML meets security
 <tr>
 <td colspan="2"><img src="https://streak-stats.demolab.com/?user=sneha-tech966&background=0B1020&stroke=1E2A4A&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE&sideLabels=C9D4F0&currStreakNum=C9D4F0&sideNums=C9D4F0&dates=6B7A9F&hide_border=false" alt="Contribution streak" width="100%"></td>
 </tr>
-</table>
+</table> 
 
 
-```mermaid
-%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#111a35','primaryBorderColor':'#22d3ee','primaryTextColor':'#c9d4f0','lineColor':'#6b7a9f','fontSize':'13px'}}}%%
-flowchart LR
-  A[SOS button] --> B[5 s cancelable countdown]
-  B --> C[Location<br/>GPS, cached or none]
-  C --> D[(Save to IndexedDB first)]
-  D --> E{Online?}
-  E -->|yes| F[POST /api/v1/sos]
-  E -->|no| G[Queued offline] -->|reconnect| F
-  F --> H[Open incident for authorities]
-```
 
 <!-- <details>
 <summary><code>more</code> &nbsp;FraudLens (in progress)</summary>
@@ -126,7 +115,7 @@ flowchart LR
 
 </details> -->
 
-/
+
 ## Currently Exploring
 
 ```text
