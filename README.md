@@ -117,27 +117,16 @@ flowchart LR
   F --> H[Open incident for authorities]
 ```
 
-<details>
+<!-- <details>
 <summary><code>more</code> &nbsp;FraudLens (in progress)</summary>
 
 <br>
 
 **[FraudLens](https://github.com/sneha-tech966/FraudLens)**: multi-layered fraud and market-manipulation detection on financial transactions, planned as four modules: Isolation Forest + LOF anomaly detection, DBSCAN temporal patterns, NetworkX graph analysis, and an ensemble risk scorer with SHAP. `Python` `scikit-learn` `pandas` `NetworkX` `SHAP` `Streamlit`
 
-</details>
+</details> -->
 
-## GitHub Stats
-
-<table>
-<tr>
-<td width="50%" valign="top"><img src="https://github-readme-stats.shion.dev/api?username=sneha-tech966&show_icons=true&hide_border=false&include_all_commits=true&count_private=true&bg_color=0b1020&border_color=1e2a4a&title_color=22d3ee&text_color=c9d4f0&icon_color=8b5cf6" alt="GitHub stats for sneha-tech966" width="100%"></td>
-<td width="50%" valign="top"><img src="https://github-readme-stats.shion.dev/api/top-langs/?username=sneha-tech966&layout=compact&hide_border=false&bg_color=0b1020&border_color=1e2a4a&title_color=22d3ee&text_color=c9d4f0" alt="Most used languages" width="100%"></td>
-</tr>
-<tr>
-<td colspan="2"><img src="https://streak-stats.demolab.com/?user=sneha-tech966&background=0B1020&stroke=1E2A4A&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE&sideLabels=C9D4F0&currStreakNum=C9D4F0&sideNums=C9D4F0&dates=6B7A9F&hide_border=false" alt="Contribution streak" width="100%"></td>
-</tr>
-</table>
-
+/
 ## Currently Exploring
 
 ```text
