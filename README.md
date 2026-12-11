@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg" alt="Sneha — AI & ML | Data Science | Frontend Development" width="100%">
+<img src="banner-v2.svg" alt="Sneha — AI & ML | Data Science | Frontend Development" width="100%">
 
 <a href="https://github.com/sneha-tech966"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=760&height=40&lines=AI+%26+ML++%7C++Data+Science++%7C++Frontend+Development;Explainable+ML%2C+NLP+and+secure+systems;B.Tech+AI+%26+DS++%C2%B7++Honours+in+Cyber+Security" alt="AI & ML | Data Science | Frontend Development"></a>
 
