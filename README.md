@@ -106,6 +106,7 @@ goal: industry-relevant AI and data projects where ML meets security
 
 <a name="exploring"></a>
 <img src="h-exploring.svg" alt="Currently Exploring" width="100%">
+learning: [ RAG document Q&A, machine learning, SQL ]
 
 
 ```mermaid
