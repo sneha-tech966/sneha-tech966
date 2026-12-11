@@ -48,85 +48,133 @@ goal: industry-relevant AI and data projects where ML meets security
 
 ## Tech Stack
 
-<a name="stack"></a>
-<img src="h-stack.svg" alt="Tech Stack" width="100%">
-
 <table>
 <tr>
-<td width="50%" valign="top"><img src="stack-languages.svg" alt="Languages: Python, TypeScript, JavaScript, C, C++, HTML5, CSS3, LaTeX, Bash, PowerShell" width="100%"></td>
-<td width="50%" valign="top"><img src="stack-ai-ml.svg" alt="AI and ML: scikit-learn, XGBoost, TensorFlow, PyTorch, OpenCV, SHAP, spaCy, NLTK, Gensim, NetworkX" width="100%"></td>
+<td width="150" valign="middle"><code>Languages</code></td>
+<td><img src="https://img.shields.io/badge/Python-111a35?style=flat-square&logo=python&logoColor=22d3ee" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-111a35?style=flat-square&logo=typescript&logoColor=22d3ee" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-111a35?style=flat-square&logo=javascript&logoColor=22d3ee" alt="JavaScript"> <img src="https://img.shields.io/badge/C-111a35?style=flat-square&logo=c&logoColor=22d3ee" alt="C"> <img src="https://img.shields.io/badge/C%2B%2B-111a35?style=flat-square&logo=cplusplus&logoColor=22d3ee" alt="C++"> <img src="https://img.shields.io/badge/HTML5-111a35?style=flat-square&logo=html5&logoColor=22d3ee" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-111a35?style=flat-square&logo=css3&logoColor=22d3ee" alt="CSS3"> <img src="https://img.shields.io/badge/LaTeX-111a35?style=flat-square&logo=latex&logoColor=22d3ee" alt="LaTeX"> <img src="https://img.shields.io/badge/Bash-111a35?style=flat-square&logo=gnubash&logoColor=22d3ee" alt="Bash"> <img src="https://img.shields.io/badge/PowerShell-111a35?style=flat-square&logo=powershell&logoColor=22d3ee" alt="PowerShell"></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="stack-data.svg" alt="Data analytics: pandas, NumPy, Matplotlib, Seaborn, Plotly, SQL, Excel, Google Sheets, Jupyter, Power BI, Tableau, Streamlit" width="100%"></td>
-<td width="50%" valign="top"><img src="stack-frontend.svg" alt="Frontend: React, Vite, Tailwind CSS, Recharts" width="100%"></td>
+<td width="150" valign="middle"><code>AI / ML</code></td>
+<td><img src="https://img.shields.io/badge/scikit--learn-111a35?style=flat-square&logo=scikitlearn&logoColor=22d3ee" alt="scikit-learn"> <img src="https://img.shields.io/badge/XGBoost-111a35?style=flat-square" alt="XGBoost"> <img src="https://img.shields.io/badge/TensorFlow-111a35?style=flat-square&logo=tensorflow&logoColor=22d3ee" alt="TensorFlow"> <img src="https://img.shields.io/badge/PyTorch-111a35?style=flat-square&logo=pytorch&logoColor=22d3ee" alt="PyTorch"> <img src="https://img.shields.io/badge/OpenCV-111a35?style=flat-square&logo=opencv&logoColor=22d3ee" alt="OpenCV"> <img src="https://img.shields.io/badge/SHAP-111a35?style=flat-square" alt="SHAP"> <img src="https://img.shields.io/badge/spaCy-111a35?style=flat-square&logo=spacy&logoColor=22d3ee" alt="spaCy"> <img src="https://img.shields.io/badge/NLTK-111a35?style=flat-square" alt="NLTK"> <img src="https://img.shields.io/badge/Gensim-111a35?style=flat-square" alt="Gensim"> <img src="https://img.shields.io/badge/NetworkX-111a35?style=flat-square" alt="NetworkX"></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="stack-backend.svg" alt="Backend and databases: FastAPI, Flask, Node.js, Express, Prisma, PostgreSQL, MySQL, SQLite" width="100%"></td>
-<td width="50%" valign="top"><img src="stack-tools.svg" alt="Developer tools: Git, GitHub, Docker, Figma, Canva, Raspberry Pi" width="100%"></td>
+<td width="150" valign="middle"><code>Data Analytics</code></td>
+<td><img src="https://img.shields.io/badge/SQL-111a35?style=flat-square" alt="SQL"> <img src="https://img.shields.io/badge/pandas-111a35?style=flat-square&logo=pandas&logoColor=22d3ee" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-111a35?style=flat-square&logo=numpy&logoColor=22d3ee" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-111a35?style=flat-square" alt="Matplotlib"> <img src="https://img.shields.io/badge/Seaborn-111a35?style=flat-square" alt="Seaborn"> <img src="https://img.shields.io/badge/Plotly-111a35?style=flat-square&logo=plotly&logoColor=22d3ee" alt="Plotly"> <img src="https://img.shields.io/badge/Jupyter-111a35?style=flat-square&logo=jupyter&logoColor=22d3ee" alt="Jupyter"> <img src="https://img.shields.io/badge/Excel-111a35?style=flat-square&logo=microsoftexcel&logoColor=22d3ee" alt="Excel"> <img src="https://img.shields.io/badge/Google_Sheets-111a35?style=flat-square&logo=googlesheets&logoColor=22d3ee" alt="Google Sheets"> <img src="https://img.shields.io/badge/Power_BI-111a35?style=flat-square&logo=powerbi&logoColor=22d3ee" alt="Power BI"> <img src="https://img.shields.io/badge/Tableau-111a35?style=flat-square&logo=tableau&logoColor=22d3ee" alt="Tableau"> <img src="https://img.shields.io/badge/Streamlit-111a35?style=flat-square&logo=streamlit&logoColor=22d3ee" alt="Streamlit"></td>
+</tr>
+<tr>
+<td width="150" valign="middle"><code>Frontend</code></td>
+<td><img src="https://img.shields.io/badge/React-111a35?style=flat-square&logo=react&logoColor=22d3ee" alt="React"> <img src="https://img.shields.io/badge/Vite-111a35?style=flat-square&logo=vite&logoColor=22d3ee" alt="Vite"> <img src="https://img.shields.io/badge/Tailwind_CSS-111a35?style=flat-square&logo=tailwindcss&logoColor=22d3ee" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Recharts-111a35?style=flat-square" alt="Recharts"></td>
+</tr>
+<tr>
+<td width="150" valign="middle"><code>Backend / DB</code></td>
+<td><img src="https://img.shields.io/badge/FastAPI-111a35?style=flat-square&logo=fastapi&logoColor=22d3ee" alt="FastAPI"> <img src="https://img.shields.io/badge/Flask-111a35?style=flat-square&logo=flask&logoColor=22d3ee" alt="Flask"> <img src="https://img.shields.io/badge/Node.js-111a35?style=flat-square&logo=nodedotjs&logoColor=22d3ee" alt="Node.js"> <img src="https://img.shields.io/badge/Express-111a35?style=flat-square&logo=express&logoColor=22d3ee" alt="Express"> <img src="https://img.shields.io/badge/Prisma-111a35?style=flat-square&logo=prisma&logoColor=22d3ee" alt="Prisma"> <img src="https://img.shields.io/badge/PostgreSQL-111a35?style=flat-square&logo=postgresql&logoColor=22d3ee" alt="PostgreSQL"> <img src="https://img.shields.io/badge/MySQL-111a35?style=flat-square&logo=mysql&logoColor=22d3ee" alt="MySQL"> <img src="https://img.shields.io/badge/SQLite-111a35?style=flat-square&logo=sqlite&logoColor=22d3ee" alt="SQLite"></td>
+</tr>
+<tr>
+<td width="150" valign="middle"><code>Dev Tools</code></td>
+<td><img src="https://img.shields.io/badge/Git-111a35?style=flat-square&logo=git&logoColor=22d3ee" alt="Git"> <img src="https://img.shields.io/badge/GitHub-111a35?style=flat-square&logo=github&logoColor=22d3ee" alt="GitHub"> <img src="https://img.shields.io/badge/Docker-111a35?style=flat-square&logo=docker&logoColor=22d3ee" alt="Docker"> <img src="https://img.shields.io/badge/Figma-111a35?style=flat-square&logo=figma&logoColor=22d3ee" alt="Figma"> <img src="https://img.shields.io/badge/Canva-111a35?style=flat-square&logo=canva&logoColor=22d3ee" alt="Canva"> <img src="https://img.shields.io/badge/Raspberry_Pi-111a35?style=flat-square&logo=raspberrypi&logoColor=22d3ee" alt="Raspberry Pi"></td>
 </tr>
 </table>
-
 
 ## Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 01 &nbsp;[ai-payment-fraud-detection](https://github.com/sneha-tech966/ai-payment-fraud-detection)
 
-#### [ai-payment-fraud-detection](https://github.com/sneha-tech966/ai-payment-fraud-detection)
+> Explainable payment-fraud scoring wrapped in layered security controls.
 
-Scores simulated payments with a Random Forest, explains each decision with SHAP, and wraps the model in layered security controls.
+<img src="https://img.shields.io/github/languages/top/sneha-tech966/ai-payment-fraud-detection?style=flat-square&labelColor=111a35&color=22d3ee" alt="top language"> <img src="https://img.shields.io/github/last-commit/sneha-tech966/ai-payment-fraud-detection?style=flat-square&labelColor=111a35&color=8b5cf6" alt="last commit"> <img src="https://img.shields.io/github/repo-size/sneha-tech966/ai-payment-fraud-detection?style=flat-square&labelColor=111a35&color=3b82f6" alt="repo size">
+<br>
+<img src="https://img.shields.io/badge/Python-111a35?style=flat-square&logo=python&logoColor=22d3ee" alt="Python"> <img src="https://img.shields.io/badge/Flask-111a35?style=flat-square&logo=flask&logoColor=22d3ee" alt="Flask"> <img src="https://img.shields.io/badge/FastAPI-111a35?style=flat-square&logo=fastapi&logoColor=22d3ee" alt="FastAPI"> <img src="https://img.shields.io/badge/scikit--learn-111a35?style=flat-square&logo=scikitlearn&logoColor=22d3ee" alt="scikit-learn"> <img src="https://img.shields.io/badge/SHAP-111a35?style=flat-square" alt="SHAP"> <img src="https://img.shields.io/badge/SQLite-111a35?style=flat-square&logo=sqlite&logoColor=22d3ee" alt="SQLite">
 
-**Problem** &nbsp;Fraud scoring is only useful if decisions are explainable and the system around the model resists abuse.
+**Problem.** Fraud scoring is only useful if decisions are explainable and the system around the model resists abuse.
 
-**Notes** &nbsp;3-class model, role-based access, brute-force lockout, append-only audit log. Macro-F1 0.885 on a held-out *synthetic* test set.
+**What it does.** Random Forest (3 classes: legitimate / suspicious / fraudulent) with per-transaction SHAP explanations; role-based access, brute-force lockout, append-only audit log. Macro-F1 0.885 on a held-out *synthetic* test set. If the ML service is down, payments are held for review, never auto-approved.
 
-`Python` `Flask` `FastAPI` `scikit-learn` `SHAP` `SQLite`
+```mermaid
+%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#111a35','primaryBorderColor':'#22d3ee','primaryTextColor':'#c9d4f0','lineColor':'#6b7a9f','fontSize':'13px'}}}%%
+flowchart LR
+  A[Login] --> B[Submit payment]
+  B --> C[Feature engineering<br/>from user history]
+  C --> D[ML API<br/>Random Forest + SHAP]
+  D --> E{Decision}
+  E -->|low risk| F[Approve]
+  E -->|medium| G[Flag]
+  E -->|high| H[Block]
+  F & G & H --> I[(DB + audit log + alerts)]
+  I --> J[Admin risk dashboard]
+```
 
-</td>
-<td width="50%" valign="top">
+### 02 &nbsp;[resume-screener-nlp](https://github.com/sneha-tech966/resume-screener-nlp)
 
-#### [resume-screener-nlp](https://github.com/sneha-tech966/resume-screener-nlp)
+> Resume ranking that also detects hidden text and unsupported skill claims.
 
-Ranks resumes against a job description and flags hidden text and unsupported skill claims that could game a screener.
+<img src="https://img.shields.io/github/languages/top/sneha-tech966/resume-screener-nlp?style=flat-square&labelColor=111a35&color=22d3ee" alt="top language"> <img src="https://img.shields.io/github/last-commit/sneha-tech966/resume-screener-nlp?style=flat-square&labelColor=111a35&color=8b5cf6" alt="last commit"> <img src="https://img.shields.io/github/repo-size/sneha-tech966/resume-screener-nlp?style=flat-square&labelColor=111a35&color=3b82f6" alt="repo size">
+<br>
+<img src="https://img.shields.io/badge/Python-111a35?style=flat-square&logo=python&logoColor=22d3ee" alt="Python"> <img src="https://img.shields.io/badge/Streamlit-111a35?style=flat-square&logo=streamlit&logoColor=22d3ee" alt="Streamlit"> <img src="https://img.shields.io/badge/spaCy-111a35?style=flat-square&logo=spacy&logoColor=22d3ee" alt="spaCy"> <img src="https://img.shields.io/badge/NLTK-111a35?style=flat-square" alt="NLTK"> <img src="https://img.shields.io/badge/Gensim-111a35?style=flat-square" alt="Gensim"> <img src="https://img.shields.io/badge/PyMuPDF-111a35?style=flat-square" alt="PyMuPDF">
 
-**Problem** &nbsp;Keyword stuffing and invisible text can inflate a candidate's rank in automated screening.
+**Problem.** Keyword stuffing and invisible text can inflate a candidate's rank in automated screening.
 
-**Notes** &nbsp;TF-IDF / Word2Vec matching, TextRank, clustering, topic modelling, PDF forensics. Flags are for human review, not verdicts.
+**What it does.** Full NLP pipeline (preprocessing, NER, TF-IDF / Word2Vec, cosine ranking, TextRank, clustering, NMF topics). Hidden text is removed before scoring, and each resume gets a trust label. Flags are warning signs for human review, not verdicts.
 
-`Python` `Streamlit` `spaCy` `NLTK` `Gensim` `PyMuPDF`
+```mermaid
+%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#111a35','primaryBorderColor':'#22d3ee','primaryTextColor':'#c9d4f0','lineColor':'#6b7a9f','fontSize':'13px'}}}%%
+flowchart LR
+  A[PDF / TXT resumes<br/>+ job description] --> B[PDF forensics<br/>remove hidden text]
+  B --> C[Preprocess + NER]
+  C --> D[TF-IDF / Word2Vec]
+  D --> E[Cosine ranking<br/>+ skill matching]
+  C --> F[Skill evidence check]
+  E --> G[Streamlit results]
+  F --> H[Trust label] --> G
+```
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### 03 &nbsp;[secure-heat](https://github.com/sneha-tech966/secure-heat)
 
-#### [secure-heat](https://github.com/sneha-tech966/secure-heat)
+> Security layer between IoT weather stations and forecasting systems.
 
-AI-assisted security layer between IoT weather stations and forecasting systems: authenticates sensors, verifies signed messages, scores readings.
+<img src="https://img.shields.io/github/languages/top/sneha-tech966/secure-heat?style=flat-square&labelColor=111a35&color=22d3ee" alt="top language"> <img src="https://img.shields.io/github/last-commit/sneha-tech966/secure-heat?style=flat-square&labelColor=111a35&color=8b5cf6" alt="last commit"> <img src="https://img.shields.io/github/repo-size/sneha-tech966/secure-heat?style=flat-square&labelColor=111a35&color=3b82f6" alt="repo size">
+<br>
+<img src="https://img.shields.io/badge/TypeScript-111a35?style=flat-square&logo=typescript&logoColor=22d3ee" alt="TypeScript"> <img src="https://img.shields.io/badge/React-111a35?style=flat-square&logo=react&logoColor=22d3ee" alt="React"> <img src="https://img.shields.io/badge/Node.js-111a35?style=flat-square&logo=nodedotjs&logoColor=22d3ee" alt="Node.js"> <img src="https://img.shields.io/badge/PostgreSQL-111a35?style=flat-square&logo=postgresql&logoColor=22d3ee" alt="PostgreSQL"> <img src="https://img.shields.io/badge/FastAPI-111a35?style=flat-square&logo=fastapi&logoColor=22d3ee" alt="FastAPI"> <img src="https://img.shields.io/badge/scikit--learn-111a35?style=flat-square&logo=scikitlearn&logoColor=22d3ee" alt="scikit-learn"> <img src="https://img.shields.io/badge/Docker-111a35?style=flat-square&logo=docker&logoColor=22d3ee" alt="Docker">
 
-**Problem** &nbsp;A compromised or spoofed sensor can feed manipulated data into weather forecasts.
+**Problem.** A compromised or spoofed sensor can feed manipulated data into weather forecasts.
 
-**Notes** &nbsp;HMAC-signed requests, replay protection, quarantine of untrusted readings, audit logging. Data and metrics are *synthetic*.
+**What it does.** Every reading is authenticated (per-sensor API key + HMAC-SHA256 signature), checked for replay, validated, and scored by an Isolation Forest plus a rule engine. Only trusted data reaches forecasting; the rest is quarantined, rejected or held for a human. Dataset and metrics are *synthetic*.
 
-`TypeScript` `React` `Node.js` `PostgreSQL` `FastAPI` `scikit-learn` `Docker`
+```mermaid
+%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#111a35','primaryBorderColor':'#22d3ee','primaryTextColor':'#c9d4f0','lineColor':'#6b7a9f','fontSize':'13px'}}}%%
+flowchart LR
+  S[Sensor] -->|signed POST| A[Auth + HMAC check]
+  A --> B[Timestamp + replay claim]
+  B --> C[Schema + physical-limit rules]
+  C --> D[ML + rule engine]
+  D --> E{Decision}
+  E -->|trusted| F[Forecasting]
+  E -->|suspicious| G[Quarantine / human review]
+  E -->|invalid| H[Reject]
+```
 
-</td>
-<td width="50%" valign="top">
+### 04 &nbsp;[suraksha-setu-maps-sos](https://github.com/sneha-tech966/suraksha-setu-maps-sos)
 
-#### [suraksha-setu-maps-sos](https://github.com/sneha-tech966/suraksha-setu-maps-sos)
+> Offline-first SOS flow for a tourist-safety platform.
 
-Offline-first SOS flow for a tourist-safety platform: saved on-device first, auto-syncs on reconnect, surfaces to authorities as an open incident.
+<img src="https://img.shields.io/github/languages/top/sneha-tech966/suraksha-setu-maps-sos?style=flat-square&labelColor=111a35&color=22d3ee" alt="top language"> <img src="https://img.shields.io/github/last-commit/sneha-tech966/suraksha-setu-maps-sos?style=flat-square&labelColor=111a35&color=8b5cf6" alt="last commit"> <img src="https://img.shields.io/github/repo-size/sneha-tech966/suraksha-setu-maps-sos?style=flat-square&labelColor=111a35&color=3b82f6" alt="repo size">
+<br>
+<img src="https://img.shields.io/badge/TypeScript-111a35?style=flat-square&logo=typescript&logoColor=22d3ee" alt="TypeScript"> <img src="https://img.shields.io/badge/IndexedDB-111a35?style=flat-square" alt="IndexedDB"> <img src="https://img.shields.io/badge/Python-111a35?style=flat-square&logo=python&logoColor=22d3ee" alt="Python">
 
-**Problem** &nbsp;An emergency alert must not be lost when connectivity drops.
+**Problem.** An emergency alert must not be lost when connectivity drops.
 
-**Notes** &nbsp;Cancelable 5-second trigger, GPS with cached fallback, queued retries, server-side caller identity enforcement.
+**What it does.** The alert is written to on-device storage before any network call, then synced automatically on reconnect. Location never blocks dispatch (live GPS, then cached, then unavailable). The backend creates the location, incident and SOS records in one transaction and ignores client-supplied identity.
 
-`TypeScript` `IndexedDB` `Python`
-
-</td>
-</tr>
-</table>
+```mermaid
+%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#111a35','primaryBorderColor':'#22d3ee','primaryTextColor':'#c9d4f0','lineColor':'#6b7a9f','fontSize':'13px'}}}%%
+flowchart LR
+  A[SOS button] --> B[5 s cancelable countdown]
+  B --> C[Location<br/>GPS, cached or none]
+  C --> D[(Save to IndexedDB first)]
+  D --> E{Online?}
+  E -->|yes| F[POST /api/v1/sos]
+  E -->|no| G[Queued offline] -->|reconnect| F
+  F --> H[Open incident for authorities]
+```
 
 <details>
 <summary><code>more</code> &nbsp;FraudLens (in progress)</summary>
