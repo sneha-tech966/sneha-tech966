@@ -48,32 +48,24 @@ goal: industry-relevant AI and data projects where ML meets security
 
 ## Tech Stack
 
+<a name="stack"></a>
+<img src="h-stack.svg" alt="Tech Stack" width="100%">
+
 <table>
 <tr>
-<td width="150" valign="middle"><code>Languages</code></td>
-<td><img src="https://img.shields.io/badge/Python-111a35?style=flat-square&logo=python&logoColor=22d3ee" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-111a35?style=flat-square&logo=typescript&logoColor=22d3ee" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-111a35?style=flat-square&logo=javascript&logoColor=22d3ee" alt="JavaScript"> <img src="https://img.shields.io/badge/C-111a35?style=flat-square&logo=c&logoColor=22d3ee" alt="C"> <img src="https://img.shields.io/badge/C%2B%2B-111a35?style=flat-square&logo=cplusplus&logoColor=22d3ee" alt="C++"> <img src="https://img.shields.io/badge/HTML5-111a35?style=flat-square&logo=html5&logoColor=22d3ee" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-111a35?style=flat-square&logo=css3&logoColor=22d3ee" alt="CSS3"> <img src="https://img.shields.io/badge/LaTeX-111a35?style=flat-square&logo=latex&logoColor=22d3ee" alt="LaTeX"> <img src="https://img.shields.io/badge/Bash-111a35?style=flat-square&logo=gnubash&logoColor=22d3ee" alt="Bash"> <img src="https://img.shields.io/badge/PowerShell-111a35?style=flat-square&logo=powershell&logoColor=22d3ee" alt="PowerShell"></td>
+<td width="50%" valign="top"><img src="stack-languages.svg" alt="Languages: Python, TypeScript, JavaScript, C, C++, HTML5, CSS3, LaTeX, Bash, PowerShell" width="100%"></td>
+<td width="50%" valign="top"><img src="stack-ai-ml.svg" alt="AI and ML: scikit-learn, XGBoost, TensorFlow, PyTorch, OpenCV, SHAP, spaCy, NLTK, Gensim, NetworkX" width="100%"></td>
 </tr>
 <tr>
-<td width="150" valign="middle"><code>AI / ML</code></td>
-<td><img src="https://img.shields.io/badge/scikit--learn-111a35?style=flat-square&logo=scikitlearn&logoColor=22d3ee" alt="scikit-learn"> <img src="https://img.shields.io/badge/XGBoost-111a35?style=flat-square" alt="XGBoost"> <img src="https://img.shields.io/badge/TensorFlow-111a35?style=flat-square&logo=tensorflow&logoColor=22d3ee" alt="TensorFlow"> <img src="https://img.shields.io/badge/PyTorch-111a35?style=flat-square&logo=pytorch&logoColor=22d3ee" alt="PyTorch"> <img src="https://img.shields.io/badge/OpenCV-111a35?style=flat-square&logo=opencv&logoColor=22d3ee" alt="OpenCV"> <img src="https://img.shields.io/badge/SHAP-111a35?style=flat-square" alt="SHAP"> <img src="https://img.shields.io/badge/spaCy-111a35?style=flat-square&logo=spacy&logoColor=22d3ee" alt="spaCy"> <img src="https://img.shields.io/badge/NLTK-111a35?style=flat-square" alt="NLTK"> <img src="https://img.shields.io/badge/Gensim-111a35?style=flat-square" alt="Gensim"> <img src="https://img.shields.io/badge/NetworkX-111a35?style=flat-square" alt="NetworkX"></td>
+<td width="50%" valign="top"><img src="stack-data.svg" alt="Data analytics: pandas, NumPy, Matplotlib, Seaborn, Plotly, SQL, Excel, Google Sheets, Jupyter, Power BI, Tableau, Streamlit" width="100%"></td>
+<td width="50%" valign="top"><img src="stack-frontend.svg" alt="Frontend: React, Vite, Tailwind CSS, Recharts" width="100%"></td>
 </tr>
 <tr>
-<td width="150" valign="middle"><code>Data Analytics</code></td>
-<td><img src="https://img.shields.io/badge/SQL-111a35?style=flat-square" alt="SQL"> <img src="https://img.shields.io/badge/pandas-111a35?style=flat-square&logo=pandas&logoColor=22d3ee" alt="pandas"> <img src="https://img.shields.io/badge/NumPy-111a35?style=flat-square&logo=numpy&logoColor=22d3ee" alt="NumPy"> <img src="https://img.shields.io/badge/Matplotlib-111a35?style=flat-square" alt="Matplotlib"> <img src="https://img.shields.io/badge/Seaborn-111a35?style=flat-square" alt="Seaborn"> <img src="https://img.shields.io/badge/Plotly-111a35?style=flat-square&logo=plotly&logoColor=22d3ee" alt="Plotly"> <img src="https://img.shields.io/badge/Jupyter-111a35?style=flat-square&logo=jupyter&logoColor=22d3ee" alt="Jupyter"> <img src="https://img.shields.io/badge/Excel-111a35?style=flat-square&logo=microsoftexcel&logoColor=22d3ee" alt="Excel"> <img src="https://img.shields.io/badge/Google_Sheets-111a35?style=flat-square&logo=googlesheets&logoColor=22d3ee" alt="Google Sheets"> <img src="https://img.shields.io/badge/Power_BI-111a35?style=flat-square&logo=powerbi&logoColor=22d3ee" alt="Power BI"> <img src="https://img.shields.io/badge/Tableau-111a35?style=flat-square&logo=tableau&logoColor=22d3ee" alt="Tableau"> <img src="https://img.shields.io/badge/Streamlit-111a35?style=flat-square&logo=streamlit&logoColor=22d3ee" alt="Streamlit"></td>
-</tr>
-<tr>
-<td width="150" valign="middle"><code>Frontend</code></td>
-<td><img src="https://img.shields.io/badge/React-111a35?style=flat-square&logo=react&logoColor=22d3ee" alt="React"> <img src="https://img.shields.io/badge/Vite-111a35?style=flat-square&logo=vite&logoColor=22d3ee" alt="Vite"> <img src="https://img.shields.io/badge/Tailwind_CSS-111a35?style=flat-square&logo=tailwindcss&logoColor=22d3ee" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/Recharts-111a35?style=flat-square" alt="Recharts"></td>
-</tr>
-<tr>
-<td width="150" valign="middle"><code>Backend / DB</code></td>
-<td><img src="https://img.shields.io/badge/FastAPI-111a35?style=flat-square&logo=fastapi&logoColor=22d3ee" alt="FastAPI"> <img src="https://img.shields.io/badge/Flask-111a35?style=flat-square&logo=flask&logoColor=22d3ee" alt="Flask"> <img src="https://img.shields.io/badge/Node.js-111a35?style=flat-square&logo=nodedotjs&logoColor=22d3ee" alt="Node.js"> <img src="https://img.shields.io/badge/Express-111a35?style=flat-square&logo=express&logoColor=22d3ee" alt="Express"> <img src="https://img.shields.io/badge/Prisma-111a35?style=flat-square&logo=prisma&logoColor=22d3ee" alt="Prisma"> <img src="https://img.shields.io/badge/PostgreSQL-111a35?style=flat-square&logo=postgresql&logoColor=22d3ee" alt="PostgreSQL"> <img src="https://img.shields.io/badge/MySQL-111a35?style=flat-square&logo=mysql&logoColor=22d3ee" alt="MySQL"> <img src="https://img.shields.io/badge/SQLite-111a35?style=flat-square&logo=sqlite&logoColor=22d3ee" alt="SQLite"></td>
-</tr>
-<tr>
-<td width="150" valign="middle"><code>Dev Tools</code></td>
-<td><img src="https://img.shields.io/badge/Git-111a35?style=flat-square&logo=git&logoColor=22d3ee" alt="Git"> <img src="https://img.shields.io/badge/GitHub-111a35?style=flat-square&logo=github&logoColor=22d3ee" alt="GitHub"> <img src="https://img.shields.io/badge/Docker-111a35?style=flat-square&logo=docker&logoColor=22d3ee" alt="Docker"> <img src="https://img.shields.io/badge/Figma-111a35?style=flat-square&logo=figma&logoColor=22d3ee" alt="Figma"> <img src="https://img.shields.io/badge/Canva-111a35?style=flat-square&logo=canva&logoColor=22d3ee" alt="Canva"> <img src="https://img.shields.io/badge/Raspberry_Pi-111a35?style=flat-square&logo=raspberrypi&logoColor=22d3ee" alt="Raspberry Pi"></td>
+<td width="50%" valign="top"><img src="stack-backend.svg" alt="Backend and databases: FastAPI, Flask, Node.js, Express, Prisma, PostgreSQL, MySQL, SQLite" width="100%"></td>
+<td width="50%" valign="top"><img src="stack-tools.svg" alt="Developer tools: Git, GitHub, Docker, Figma, Canva, Raspberry Pi" width="100%"></td>
 </tr>
 </table>
+
 
 ## Projects
 
