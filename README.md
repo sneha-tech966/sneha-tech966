@@ -4,18 +4,17 @@
 
 <p>
 <a href="#about"><code>about</code></a> &nbsp;·&nbsp;
-<a href="#tech-stack"><code>stack</code></a> &nbsp;·&nbsp;
+<a href="#stack"><code>stack</code></a> &nbsp;·&nbsp;
 <a href="#projects"><code>projects</code></a> &nbsp;·&nbsp;
-<a href="#github-stats"><code>stats</code></a> &nbsp;·&nbsp;
-<a href="#currently-exploring"><code>exploring</code></a> &nbsp;·&nbsp;
+<a href="#stats"><code>stats</code></a> &nbsp;·&nbsp;
+<a href="#exploring"><code>exploring</code></a> &nbsp;·&nbsp;
 <a href="#connect"><code>connect</code></a>
 </p>
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%">
-
-## About
+<a name="about"></a>
+<img src="assets/h-about.svg" alt="About" width="100%">
 
 ```yaml
 # sneha.config.yaml
@@ -44,9 +43,8 @@ learning: [ GAN/CTGAN synthetic data, model explainability, secure data pipeline
 goal: industry-relevant AI and data projects where ML meets security
 ```
 
-<img src="assets/divider.svg" alt="" width="100%">
-
-## Tech Stack
+<a name="stack"></a>
+<img src="assets/h-stack.svg" alt="Tech Stack" width="100%">
 
 <table>
 <tr>
@@ -63,74 +61,17 @@ goal: industry-relevant AI and data projects where ML meets security
 </tr>
 </table>
 
-<img src="assets/divider.svg" alt="" width="100%">
-
-## Projects
+<a name="projects"></a>
+<img src="assets/h-projects.svg" alt="Projects" width="100%">
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### [ai-payment-fraud-detection](https://github.com/sneha-tech966/ai-payment-fraud-detection)
-
-Scores simulated online payments with a Random Forest, explains each decision with SHAP, and wraps the model in layered security controls.
-
-**Problem:** fraud scoring is only useful if decisions are explainable and the system around the model resists abuse.
-
-**Highlights:** 3-class model (legitimate / suspicious / fraudulent), role-based access, brute-force lockout, append-only audit log. Macro-F1 0.885 on a held-out *synthetic* test set.
-
-`Python` `Flask` `FastAPI` `scikit-learn` `SHAP` `SQLite`
-
-[Repository →](https://github.com/sneha-tech966/ai-payment-fraud-detection)
-
-</td>
-<td width="50%" valign="top">
-
-### [resume-screener-nlp](https://github.com/sneha-tech966/resume-screener-nlp)
-
-Ranks resumes against a job description and flags hidden text and unsupported skill claims that could game an automated screener.
-
-**Problem:** keyword stuffing and invisible text can inflate a candidate's rank in automated screening.
-
-**Highlights:** TF-IDF / Word2Vec matching, TextRank summaries, clustering and topic modelling, PDF forensics. Flags are warning signs for human review, not verdicts.
-
-`Python` `Streamlit` `spaCy` `NLTK` `Gensim` `PyMuPDF`
-
-[Repository →](https://github.com/sneha-tech966/resume-screener-nlp)
-
-</td>
+<td width="50%" valign="top"><a href="https://github.com/sneha-tech966/ai-payment-fraud-detection"><img src="assets/card-1.svg" alt="ai-payment-fraud-detection: explainable payment-fraud scoring with layered security controls" width="100%"></a></td>
+<td width="50%" valign="top"><a href="https://github.com/sneha-tech966/resume-screener-nlp"><img src="assets/card-2.svg" alt="resume-screener-nlp: resume ranking with hidden-text and unsupported-skill detection" width="100%"></a></td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### [secure-heat](https://github.com/sneha-tech966/secure-heat)
-
-An AI-assisted security layer between IoT weather stations and forecasting systems: authenticates sensors, verifies signed messages, and scores readings with ML plus rules.
-
-**Problem:** a compromised or spoofed sensor can feed manipulated data into forecasts.
-
-**Highlights:** HMAC-signed requests, replay protection, quarantine and review of untrusted readings, audit logging. Dataset and metrics are *synthetic*.
-
-`TypeScript` `React` `Node.js` `PostgreSQL` `FastAPI` `scikit-learn` `Docker`
-
-[Repository →](https://github.com/sneha-tech966/secure-heat)
-
-</td>
-<td width="50%" valign="top">
-
-### [suraksha-setu-maps-sos](https://github.com/sneha-tech966/suraksha-setu-maps-sos)
-
-Offline-first SOS flow for a tourist-safety platform: the alert is saved on the device first, syncs automatically on reconnect, and appears to authorities as an open incident.
-
-**Problem:** an emergency alert must not be lost when connectivity drops.
-
-**Highlights:** cancelable 5-second trigger, GPS with cached fallback, queued retries, server-side caller identity enforcement.
-
-`TypeScript` `IndexedDB` `Python`
-
-[Repository →](https://github.com/sneha-tech966/suraksha-setu-maps-sos)
-
-</td>
+<td width="50%" valign="top"><a href="https://github.com/sneha-tech966/secure-heat"><img src="assets/card-3.svg" alt="secure-heat: security layer for IoT weather-station data pipelines" width="100%"></a></td>
+<td width="50%" valign="top"><a href="https://github.com/sneha-tech966/suraksha-setu-maps-sos"><img src="assets/card-4.svg" alt="suraksha-setu-maps-sos: offline-first SOS flow for tourist safety" width="100%"></a></td>
 </tr>
 </table>
 
@@ -143,9 +84,8 @@ Offline-first SOS flow for a tourist-safety platform: the alert is saved on the 
 
 </details>
 
-<img src="assets/divider.svg" alt="" width="100%">
-
-## GitHub Stats
+<a name="stats"></a>
+<img src="assets/h-stats.svg" alt="GitHub Stats" width="100%">
 
 <table>
 <tr>
@@ -157,9 +97,8 @@ Offline-first SOS flow for a tourist-safety platform: the alert is saved on the 
 </tr>
 </table>
 
-<img src="assets/divider.svg" alt="" width="100%">
-
-## Currently Exploring
+<a name="exploring"></a>
+<img src="assets/h-exploring.svg" alt="Currently Exploring" width="100%">
 
 ```text
 [~] explainable ML           SHAP for per-decision risk explanations
@@ -168,9 +107,8 @@ Offline-first SOS flow for a tourist-safety platform: the alert is saved on the 
 [~] secure system design     signed requests, replay protection, audit trails
 ```
 
-<img src="assets/divider.svg" alt="" width="100%">
-
-## Connect
+<a name="connect"></a>
+<img src="assets/h-connect.svg" alt="Connect" width="100%">
 
 <p>
 <a href="https://www.linkedin.com/in/sneha-b716362a7/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="170"></a>
