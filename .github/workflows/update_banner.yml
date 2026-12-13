@@ -1,0 +1,35 @@
+name: Update profile banner
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"      # every 6 hours (UTC)
+  workflow_dispatch:            # lets you run it manually from the Actions tab
+  push:
+    paths:
+      - "scripts/generate_banner.py"
+      - ".github/workflows/update-banner.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  banner:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate banner from live GitHub data
+        env:
+          # Optional: add a personal access token named PROFILE_TOKEN (scope: read:user)
+          # to also count private contributions in the streak. Falls back to the default token.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python3 scripts/generate_banner.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/profile-banner.svg
+          git diff --cached --quiet || git commit -m "chore: refresh profile banner"
+          git push
