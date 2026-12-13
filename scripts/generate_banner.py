@@ -10,6 +10,7 @@ from collections import Counter
 from xml.sax.saxutils import escape as E
 
 TAGLINE = "AI & ML  |  Data Science  |  Frontend Development"   # edit freely
+FOCUS = ["AI/ML", "Frontend Development", "Data Analytics", "Security"]   # pills, edit freely
 OUT = "assets/profile-banner.svg"
 
 QUERY = """
@@ -106,14 +107,18 @@ def render(d):
     a(f'<text x="214" y="146" font-family="{SANS}" font-size="{fs}" font-weight="800" fill="#fff">{name}</text>')
     a(f'<text clip-path="url(#type)" x="216" y="180" font-family="{MONO}" font-size="16" fill="{TX}">{E(TAGLINE)}</text>')
     a(f'<rect x="216" y="166" width="9" height="18" fill="{CY}"><animate attributeName="x" values="216;216;{216+tw-8}" keyTimes="0;.12;.45" dur="9s" begin="0s" fill="freeze"/><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>')
-    # language pills
-    x = 216
-    for i, lang in enumerate(d["langs"]):
-        w = len(lang) * 8.4 + 30
-        a(f'<g><rect x="{x:.0f}" y="214" width="{w:.0f}" height="30" rx="15" fill="{VI}" fill-opacity=".10" stroke="{CY}" stroke-opacity=".55"/>'
-          f'<text x="{x+w/2:.0f}" y="234" text-anchor="middle" font-family="{MONO}" font-size="12.5" font-weight="600" fill="{TX}">{E(lang)}</text>'
+    # focus-area pills (2 rows of 2)
+    pos = {0: (216, 204), 1: (216 + len(FOCUS[0]) * 8.4 + 30 + 10, 204)} if len(FOCUS) > 1 else {0: (216, 204)}
+    row2 = 216
+    for i, label in enumerate(FOCUS):
+        w = len(label) * 8.4 + 30
+        if i < 2:
+            x, y = (216, 204) if i == 0 else (216 + len(FOCUS[0]) * 8.4 + 30 + 10, 204)
+        else:
+            x, y = (row2, 244); row2 += w + 10
+        a(f'<g><rect x="{x:.0f}" y="{y}" width="{w:.0f}" height="30" rx="15" fill="{VI}" fill-opacity=".10" stroke="{CY}" stroke-opacity=".55"/>'
+          f'<text x="{x+w/2:.0f}" y="{y+20}" text-anchor="middle" font-family="{MONO}" font-size="12.5" font-weight="600" fill="{TX}">{E(label)}</text>'
           f'<animate attributeName="opacity" values="0;0;1" keyTimes="0;{.3+i*.06:.2f};{.38+i*.06:.2f}" dur="9s" begin="0s" fill="freeze"/></g>')
-        x += w + 10
     # stats
     a(f'<line x1="690" y1="70" x2="690" y2="236" stroke="#24325c"/>')
     stats = [("REPOS", d["repos"], 730, 118), ("FOLLOWERS", d["followers"], 860, 118),
