@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="assets/profile-banner.svg" alt="Sneha — AI & ML | Data Science | Frontend Development" width="100%">
@@ -12,6 +13,10 @@
 <a href="#github-stats"><code>stats</code></a> &nbsp;·&nbsp;
 <a href="#currently-exploring"><code>exploring</code></a> &nbsp;·&nbsp;
 <a href="#connect"><code>connect</code></a>
+
+<br><br>
+
+<img src="assets/collab-ticker.svg" alt="Open to collaborations: AI/ML, data analytics, frontend development, security" width="100%">
 
 </div>
 
@@ -92,12 +97,9 @@ goal: industry-relevant AI and data projects where ML meets security
 
 ## GitHub Stats
 
-<table>
-<tr>
-<td width="50%" valign="top"><img src="https://github-readme-stats.shion.dev/api?username=sneha-tech966&show_icons=true&hide_border=false&include_all_commits=true&count_private=true&bg_color=0b1020&border_color=1e2a4a&title_color=22d3ee&text_color=c9d4f0&icon_color=8b5cf6" alt="GitHub stats for sneha-tech966" width="100%"></td>
-<td width="50%" valign="top"><img src="https://github-readme-stats.shion.dev/api/top-langs/?username=sneha-tech966&layout=compact&hide_border=false&bg_color=0b1020&border_color=1e2a4a&title_color=22d3ee&text_color=c9d4f0" alt="Most used languages" width="100%"></td>
-</tr>
-</table>
+<img src="assets/stats-card.svg" alt="GitHub stats and most used languages" width="100%">
+
+<img src="assets/streak-card.svg" alt="Contributions, current streak and longest streak" width="100%">
 
 ## Currently Exploring
 
@@ -106,6 +108,21 @@ goal: industry-relevant AI and data projects where ML meets security
 [~] machine learning     learning and practising
 [~] SQL                  learning
 ```
+
+## Connect
+
+<p>
+<a href="https://www.linkedin.com/in/sneha-b716362a7/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/sneha-tech966"><img src="https://img.shields.io/badge/GITHUB-111a35?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="mailto:vsneha7825@gmail.com"><img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+<!-- Portfolio: add a badge here once the URL is confirmed -->
+
+## Profile Views
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=sneha-tech966&label=PROFILE+VIEWS&color=22d3ee&style=for-the-badge&labelColor=111a35" alt="Profile views">
+</p>
 
 ## Connect
 
